@@ -1,0 +1,414 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_slide_a
+=== Design Unit: work.slide_rtl
+=================================================================================
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      17        13         4    76.47%
+
+================================Condition Details================================
+
+Condition Coverage for instance /ge_double_scalarmult_dpi_tb_new/dut/u_slide_a --
+
+  File ../../others/slide_rtl.sv
+----------------Focused Condition View-------------------
+Line       58 Item    1  (i == 255)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       65 Item    1  (r[i] != 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       66 Item    1  (i == 255)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  ((i + b) < 256)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       78 Item    1  (r[i+b] != 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       79 Item    1  (b == 6)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       84 Item    1  (sum <= 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       85 Item    1  (diff >= -15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       90 Item    1  (b == 6)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (b == 6)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (b == 6)_0            -                             
+  Row   2:    ***0***  (b == 6)_1            -                             
+
+----------------Focused Condition View-------------------
+Line       97 Item    1  (found_non_zero || (k >= 256))
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  found_non_zero         Y
+      (k >= 256)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  found_non_zero_0      ~(k >= 256)                   
+  Row   2:          1  found_non_zero_1      -                             
+  Row   3:          1  (k >= 256)_0          ~found_non_zero               
+  Row   4:    ***0***  (k >= 256)_1          ~found_non_zero               
+
+----------------Focused Condition View-------------------
+Line       104 Item    1  (b == 6)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (b == 6)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (b == 6)_0            -                             
+  Row   2:    ***0***  (b == 6)_1            -                             
+
+----------------Focused Condition View-------------------
+Line       111 Item    1  (i == 255)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       147 Item    1  (i == 255)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       182 Item    1  ((k < 256) && ~found_non_zero)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+       (k < 256)         N  '_0' not hit             Hit '_0'
+  found_non_zero         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (k < 256)_0           -                             
+  Row   2:          1  (k < 256)_1           ~found_non_zero               
+  Row   3:          1  found_non_zero_0      (k < 256)                     
+  Row   4:          1  found_non_zero_1      (k < 256)                     
+
+----------------Focused Condition View-------------------
+Line       183 Item    1  (r[k] == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_slide_b
+=== Design Unit: work.slide_rtl
+=================================================================================
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      17        13         4    76.47%
+
+================================Condition Details================================
+
+Condition Coverage for instance /ge_double_scalarmult_dpi_tb_new/dut/u_slide_b --
+
+  File ../../others/slide_rtl.sv
+----------------Focused Condition View-------------------
+Line       58 Item    1  (i == 255)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       65 Item    1  (r[i] != 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       66 Item    1  (i == 255)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  ((i + b) < 256)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       78 Item    1  (r[i+b] != 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       79 Item    1  (b == 6)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       84 Item    1  (sum <= 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       85 Item    1  (diff >= -15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       90 Item    1  (b == 6)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (b == 6)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (b == 6)_0            -                             
+  Row   2:    ***0***  (b == 6)_1            -                             
+
+----------------Focused Condition View-------------------
+Line       97 Item    1  (found_non_zero || (k >= 256))
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  found_non_zero         Y
+      (k >= 256)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  found_non_zero_0      ~(k >= 256)                   
+  Row   2:          1  found_non_zero_1      -                             
+  Row   3:          1  (k >= 256)_0          ~found_non_zero               
+  Row   4:    ***0***  (k >= 256)_1          ~found_non_zero               
+
+----------------Focused Condition View-------------------
+Line       104 Item    1  (b == 6)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (b == 6)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (b == 6)_0            -                             
+  Row   2:    ***0***  (b == 6)_1            -                             
+
+----------------Focused Condition View-------------------
+Line       111 Item    1  (i == 255)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       147 Item    1  (i == 255)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       182 Item    1  ((k < 256) && ~found_non_zero)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+       (k < 256)         N  '_0' not hit             Hit '_0'
+  found_non_zero         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (k < 256)_0           -                             
+  Row   2:          1  (k < 256)_1           ~found_non_zero               
+  Row   3:          1  found_non_zero_0      (k < 256)                     
+  Row   4:          1  found_non_zero_1      (k < 256)                     
+
+----------------Focused Condition View-------------------
+Line       183 Item    1  (r[k] == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut
+=== Design Unit: work.ge_double_scalarmult
+=================================================================================
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      20        18         2    90.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /ge_double_scalarmult_dpi_tb_new/dut --
+
+  File ge_double_scalarmult_new.sv
+----------------Focused Condition View-------------------
+Line       443 Item    1  (slide_a_done && slide_b_done)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       450 Item    1  ((aslide[i] != 0) || (bslide[i] != 0))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       452 Item    1  (i == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       463 Item    1  (aslide[i] != 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       465 Item    1  (bslide[i] != 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       476 Item    1  (bslide[i] != 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       491 Item    1  (i == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       534 Item    1  ((aslide[i] == 0) && (bslide[i] == 0))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       546 Item    1  (aslide[i] > 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       548 Item    1  (aslide[i] < 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       551 Item    1  (bslide[i] > 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       553 Item    1  (bslide[i] < 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       566 Item    1  (aslide[i] > 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       572 Item    1  (aslide[i] < 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (aslide[i] < 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (aslide[i] < 0)_0     -                             
+  Row   2:          1  (aslide[i] < 0)_1     -                             
+
+----------------Focused Condition View-------------------
+Line       590 Item    1  (bslide[i] > 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       596 Item    1  (bslide[i] < 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (bslide[i] < 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (bslide[i] < 0)_0     -                             
+  Row   2:          1  (bslide[i] < 0)_1     -                             
+
+----------------Focused Condition View-------------------
+Line       613 Item    1  (i == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new_sv_unit
+=== Design Unit: work.ge_double_scalarmult_dpi_tb_new_sv_unit
+=================================================================================
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       5         0         5     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /ge_double_scalarmult_dpi_tb_new_sv_unit --
+
+  File ge_double_scalarmult_dpi_tb_new.sv
+----------------Focused Condition View-------------------
+Line       194 Item    1  (this.SMALL_NEG_MIN > this.SMALL_NEG_MAX)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                                 Input Term   Covered  Reason for no coverage   Hint
+                                -----------  --------  -----------------------  --------------
+  (this.SMALL_NEG_MIN > this.SMALL_NEG_MAX)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                                   Non-masking condition(s)      
+ ---------  ---------  --------------------                         -------------------------     
+  Row   1:    ***0***  (this.SMALL_NEG_MIN > this.SMALL_NEG_MAX)_0  -                             
+  Row   2:    ***0***  (this.SMALL_NEG_MIN > this.SMALL_NEG_MAX)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       197 Item    1  (this.LARGE_NEG_MIN > this.LARGE_NEG_MAX)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                                 Input Term   Covered  Reason for no coverage   Hint
+                                -----------  --------  -----------------------  --------------
+  (this.LARGE_NEG_MIN > this.LARGE_NEG_MAX)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                                   Non-masking condition(s)      
+ ---------  ---------  --------------------                         -------------------------     
+  Row   1:    ***0***  (this.LARGE_NEG_MIN > this.LARGE_NEG_MAX)_0  -                             
+  Row   2:    ***0***  (this.LARGE_NEG_MIN > this.LARGE_NEG_MAX)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       200 Item    1  (this.LARGE_POS_MIN > this.MAX_SCALAR)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                              Input Term   Covered  Reason for no coverage   Hint
+                             -----------  --------  -----------------------  --------------
+  (this.LARGE_POS_MIN > this.MAX_SCALAR)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                                Non-masking condition(s)      
+ ---------  ---------  --------------------                      -------------------------     
+  Row   1:    ***0***  (this.LARGE_POS_MIN > this.MAX_SCALAR)_0  -                             
+  Row   2:    ***0***  (this.LARGE_POS_MIN > this.MAX_SCALAR)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       309 Item    1  ((this.point_type != POINT_NEUTRAL) && (this.point_type != POINT_BASE))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+                          Input Term   Covered  Reason for no coverage   Hint
+                         -----------  --------  -----------------------  --------------
+  (this.point_type != POINT_NEUTRAL)         N  '_0' not hit             Hit '_0'
+     (this.point_type != POINT_BASE)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                            Non-masking condition(s)      
+ ---------  ---------  --------------------                  -------------------------     
+  Row   1:    ***0***  (this.point_type != POINT_NEUTRAL)_0  -                             
+  Row   2:          1  (this.point_type != POINT_NEUTRAL)_1  (this.point_type != POINT_BASE)
+  Row   3:    ***0***  (this.point_type != POINT_BASE)_0     (this.point_type != POINT_NEUTRAL)
+  Row   4:          1  (this.point_type != POINT_BASE)_1     (this.point_type != POINT_NEUTRAL)
+
+
+
+
+Total Coverage By Instance (filtered view): 74.57%
+

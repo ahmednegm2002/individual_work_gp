@@ -1,0 +1,1915 @@
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_slide_a
+=== Design Unit: work.slide_rtl
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Branches                        63        60         3         0    95.23%
+    Conditions                      17        13         4         0    76.47%
+    FSM States                      16        15         1         0    93.75%
+    FSM Transitions                 40        23        17         0    57.50%
+    Statements                      68        65         3         0    95.58%
+    Toggles                        150       140        10         0    93.33%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_slide_b
+=== Design Unit: work.slide_rtl
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Branches                        63        60         3         0    95.23%
+    Conditions                      17        13         4         0    76.47%
+    FSM States                      16        15         1         0    93.75%
+    FSM Transitions                 40        23        17         0    57.50%
+    Statements                      68        65         3         0    95.58%
+    Toggles                        150       140        10         0    93.33%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/bi_rom
+=== Design Unit: work.bi_constants_rom
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Branches                         9         8         1         0    88.88%
+    Statements                      28        25         3         0    89.28%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv0/u_fe_fdd
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       526       754         0    41.09%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv0/u_fe_sug
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1024       256         0    80.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv0/u_fe_mul
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     165       165         0         0   100.00%
+    Toggles                      16320     15920       400         0    97.54%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_sq_inst1
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     128       128         0         0   100.00%
+    Toggles                      11072      8264      2808         0    74.63%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_sq_inst2
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     128       128         0         0   100.00%
+    Toggles                      11072      8264      2808         0    74.63%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_sq2_inst
+=== Design Unit: work.fe_sq2
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     138       138         0         0   100.00%
+    Toggles                      11072      8264      2808         0    74.63%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_add_inst1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       526       754         0    41.09%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_sq_inst3
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     128       128         0         0   100.00%
+    Toggles                      11072      8266      2806         0    74.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_add_inst2
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_sub_inst1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_sub_inst2
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_dbl/u_ge_p2_dbl/fe_sub_inst3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convA2/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convA2/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convA2/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convA2/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     14670      2866         0    83.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     14670      2866         0    83.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     14668      2868         0    83.64%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/add_Z3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add1/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_1/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_1/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_1/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_1/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv1/u_fe_fdd
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv1/u_fe_sug
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv1/u_fe_mul
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     165       165         0         0   100.00%
+    Toggles                      16320     15920       400         0    97.54%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/add_Z3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add2/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_2/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_2/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_2/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_2/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv2/u_fe_fdd
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv2/u_fe_sug
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv2/u_fe_mul
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     165       165         0         0   100.00%
+    Toggles                      16320     15920       400         0    97.54%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/add_Z3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add3/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_3/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_3/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_3/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_3/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv3/u_fe_fdd
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv3/u_fe_sug
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv3/u_fe_mul
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     165       165         0         0   100.00%
+    Toggles                      16320     15920       400         0    97.54%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/add_Z3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add4/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_4/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_4/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_4/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_4/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv4/u_fe_fdd
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv4/u_fe_sug
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv4/u_fe_mul
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     165       165         0         0   100.00%
+    Toggles                      16320     15920       400         0    97.54%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/add_Z3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add5/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_5/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_5/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_5/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_5/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv5/u_fe_fdd
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv5/u_fe_sug
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv5/u_fe_mul
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     165       165         0         0   100.00%
+    Toggles                      16320     15920       400         0    97.54%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/add_Z3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add6/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_6/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_6/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_6/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_6/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv6/u_fe_fdd
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv6/u_fe_sug
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv6/u_fe_mul
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     165       165         0         0   100.00%
+    Toggles                      16320     15920       400         0    97.54%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/add_Z3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add7/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_7/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_7/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_7/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_convp3_7/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv7/u_fe_fdd
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv7/u_fe_sug
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_conv7/u_fe_mul
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     165       165         0         0   100.00%
+    Toggles                      16320     15920       400         0    97.54%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_sq_inst1
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     128       128         0         0   100.00%
+    Toggles                      11072     10680       392         0    96.45%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_sq_inst2
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     128       128         0         0   100.00%
+    Toggles                      11072     10680       392         0    96.45%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_sq2_inst
+=== Design Unit: work.fe_sq2
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     138       138         0         0   100.00%
+    Toggles                      11072     10680       392         0    96.45%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_add_inst1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_sq_inst3
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     128       128         0         0   100.00%
+    Toggles                      11072     10720       352         0    96.82%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_add_inst2
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_sub_inst1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_sub_inst2
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p2_dbl/fe_sub_inst3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p3/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p3/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p3/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p3/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p3_B/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p3_B/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p3_B/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p3_B/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/add_Z3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_add_a/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/mul_ZZ
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/add_Z3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_sub_a/sub_T3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17464        72         0    99.58%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17464        72         0    99.58%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/add_xy2d3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_madd/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17464        72         0    99.58%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17464        72         0    99.58%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17466        70         0    99.60%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       640       640         0    50.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/add_xy2d3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280      1280         0         0   100.00%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_msub/sub_T3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                      11        11         0         0   100.00%
+    Toggles                       1280       660       620         0    51.56%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p2/fe_mul_inst0
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p2/fe_mul_inst1
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_p1p1_to_p2/fe_mul_inst2
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Statements                     184       184         0         0   100.00%
+    Toggles                      17536     17476        60         0    99.65%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut
+=== Design Unit: work.ge_double_scalarmult
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Branches                        59        57         2         0    96.61%
+    Conditions                      20        18         2         0    90.00%
+    FSM States                       -         -         -        11  Excluded
+    FSM Transitions                  -         -         -        25  Excluded
+    Statements                      95        95         0         0   100.00%
+    Toggles                         54        50         4         0    92.59%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new
+=== Design Unit: work.ge_double_scalarmult_dpi_tb_new
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Branches                         -         -         -        30  Excluded
+    Conditions                       -         -         -        12  Excluded
+    Covergroups                      1        na        na         0   100.00%
+        Coverpoints/Crosses         12        na        na         0        na
+            Covergroup Bins         49        49         0         0   100.00%
+    Statements                       -         -         -       246  Excluded
+    Toggles                          -         -         -      3916  Excluded
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new_sv_unit
+=== Design Unit: work.ge_double_scalarmult_dpi_tb_new_sv_unit
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
+    ----------------              ----      ----    ------  --------  --------
+    Branches                        27        12        15         0    44.44%
+    Conditions                       5         0         5         0     0.00%
+    Statements                      39        12        27         0    30.76%
+
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 87.32%
+

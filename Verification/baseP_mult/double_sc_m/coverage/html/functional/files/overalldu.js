@@ -1,0 +1,2 @@
+var g_data = {"ds_list":{"22":[-1,"ge_double_scalarmult_dpi_tb_new",100.00,1]},"ds":{"g":[1,-1,100.00],"cvpc":[12,-1,-1.00],"gb":[49,49,-1.00],"tc":100.00},"du":{"g":[1,-1,100.00],"cvpc":[12,-1,-1.00],"gb":[49,49,-1.00],"tc":100.00}};
+processOverallduData(g_data);

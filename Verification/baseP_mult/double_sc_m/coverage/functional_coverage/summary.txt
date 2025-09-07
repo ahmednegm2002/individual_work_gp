@@ -1,0 +1,17 @@
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new
+=== Design Unit: work.ge_double_scalarmult_dpi_tb_new
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses         12        na        na        na
+            Covergroup Bins         49        49         0   100.00%
+
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+

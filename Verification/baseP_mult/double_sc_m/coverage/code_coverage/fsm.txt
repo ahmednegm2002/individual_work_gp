@@ -1,0 +1,237 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_slide_a
+=== Design Unit: work.slide_rtl
+=================================================================================
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                      16        15         1    93.75%
+    FSM Transitions                 40        23        17    57.50%
+
+================================FSM Details================================
+
+FSM Coverage for instance /ge_double_scalarmult_dpi_tb_new/dut/u_slide_a --
+
+FSM_ID: cs
+    Current State Object : cs
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  53                IDLE                   0
+  57                INIT                   1
+  62           MAIN_LOOP                   2
+  64            CHECK_RI                   3
+ 110         INCREMENT_I                  15
+ 115                DONE                  16
+  70              B_LOOP                   4
+  72        CHECK_BOUNDS                   5
+  77          CHECK_R_IB                   6
+ 103         INCREMENT_B                  13
+  83         COMPARE_ADD                   7
+ 108             BREAK_B                  14
+  94          UPDATE_SUB                  10
+  89          UPDATE_ADD                   8
+  96          CARRY_LOOP                  11
+ 101         BREAK_CARRY                  12
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                 725          
+                    INIT                 290          
+               MAIN_LOOP                 145          
+                CHECK_RI               37120          
+             INCREMENT_I               36998          
+                    DONE                 145          
+                  B_LOOP               16655          
+            CHECK_BOUNDS               16655          
+              CHECK_R_IB               16576          
+             INCREMENT_B               13586          
+             COMPARE_ADD                8345          
+                 BREAK_B                2171          
+              UPDATE_SUB                1459          
+              UPDATE_ADD                4715          
+              CARRY_LOOP                2918          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  54                   0                 145          IDLE -> INIT                  
+  58                   1                 145          INIT -> MAIN_LOOP             
+  62                   3                 145          MAIN_LOOP -> CHECK_RI          
+  67                   5               33929          CHECK_RI -> INCREMENT_I          
+  66                   6                 122          CHECK_RI -> DONE              
+  65                   7                3069          CHECK_RI -> B_LOOP            
+ 112                   9               36975          INCREMENT_I -> CHECK_RI          
+ 111                  10                  23          INCREMENT_I -> DONE           
+ 115                  12                 145          DONE -> IDLE                  
+  70                  13               16655          B_LOOP -> CHECK_BOUNDS          
+  74                  15                  79          CHECK_BOUNDS -> INCREMENT_I          
+  73                  16               16576          CHECK_BOUNDS -> CHECK_R_IB          
+  80                  18                7412          CHECK_R_IB -> INCREMENT_B          
+  79                  19                 819          CHECK_R_IB -> INCREMENT_I          
+  78                  20                8345          CHECK_R_IB -> COMPARE_ADD          
+ 105                  22               13586          INCREMENT_B -> B_LOOP          
+  86                  25                2171          COMPARE_ADD -> BREAK_B          
+  85                  26                1459          COMPARE_ADD -> UPDATE_SUB          
+  84                  27                4715          COMPARE_ADD -> UPDATE_ADD          
+ 108                  29                2171          BREAK_B -> INCREMENT_I          
+  94                  31                1459          UPDATE_SUB -> CARRY_LOOP          
+  91                  33                4715          UPDATE_ADD -> INCREMENT_B          
+  97                  36                1459          CARRY_LOOP -> INCREMENT_B          
+    Uncovered States :
+    ------------------
+                   State
+                   -----
+             BREAK_CARRY
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  43                   2          INIT -> IDLE        
+  43                   4          MAIN_LOOP -> IDLE   
+  43                   8          CHECK_RI -> IDLE    
+  43                  11          INCREMENT_I -> IDLE 
+  43                  14          B_LOOP -> IDLE      
+  43                  17          CHECK_BOUNDS -> IDLE
+  43                  21          CHECK_R_IB -> IDLE  
+ 104                  23          INCREMENT_B -> INCREMENT_I
+  43                  24          INCREMENT_B -> IDLE 
+  43                  28          COMPARE_ADD -> IDLE 
+  43                  30          BREAK_B -> IDLE     
+  43                  32          UPDATE_SUB -> IDLE  
+  90                  34          UPDATE_ADD -> INCREMENT_I
+  43                  35          UPDATE_ADD -> IDLE  
+  43                  37          CARRY_LOOP -> IDLE  
+ 101                  38          BREAK_CARRY -> INCREMENT_B
+  43                  39          BREAK_CARRY -> IDLE 
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                  16        15         1    93.75%
+        FSM Transitions             40        23        17    57.50%
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new/dut/u_slide_b
+=== Design Unit: work.slide_rtl
+=================================================================================
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                      16        15         1    93.75%
+    FSM Transitions                 40        23        17    57.50%
+
+================================FSM Details================================
+
+FSM Coverage for instance /ge_double_scalarmult_dpi_tb_new/dut/u_slide_b --
+
+FSM_ID: cs
+    Current State Object : cs
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  53                IDLE                   0
+  57                INIT                   1
+  62           MAIN_LOOP                   2
+  64            CHECK_RI                   3
+ 110         INCREMENT_I                  15
+ 115                DONE                  16
+  70              B_LOOP                   4
+  72        CHECK_BOUNDS                   5
+  77          CHECK_R_IB                   6
+ 103         INCREMENT_B                  13
+  83         COMPARE_ADD                   7
+ 108             BREAK_B                  14
+  94          UPDATE_SUB                  10
+  89          UPDATE_ADD                   8
+  96          CARRY_LOOP                  11
+ 101         BREAK_CARRY                  12
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                 725          
+                    INIT                 290          
+               MAIN_LOOP                 145          
+                CHECK_RI               37120          
+             INCREMENT_I               36990          
+                    DONE                 145          
+                  B_LOOP               11532          
+            CHECK_BOUNDS               11532          
+              CHECK_R_IB               11477          
+             INCREMENT_B                9410          
+             COMPARE_ADD                5719          
+                 BREAK_B                1520          
+              UPDATE_SUB                1005          
+              UPDATE_ADD                3194          
+              CARRY_LOOP                2010          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  54                   0                 145          IDLE -> INIT                  
+  58                   1                 145          INIT -> MAIN_LOOP             
+  62                   3                 145          MAIN_LOOP -> CHECK_RI          
+  67                   5               34868          CHECK_RI -> INCREMENT_I          
+  66                   6                 130          CHECK_RI -> DONE              
+  65                   7                2122          CHECK_RI -> B_LOOP            
+ 112                   9               36975          INCREMENT_I -> CHECK_RI          
+ 111                  10                  15          INCREMENT_I -> DONE           
+ 115                  12                 145          DONE -> IDLE                  
+  70                  13               11532          B_LOOP -> CHECK_BOUNDS          
+  74                  15                  55          CHECK_BOUNDS -> INCREMENT_I          
+  73                  16               11477          CHECK_BOUNDS -> CHECK_R_IB          
+  80                  18                5211          CHECK_R_IB -> INCREMENT_B          
+  79                  19                 547          CHECK_R_IB -> INCREMENT_I          
+  78                  20                5719          CHECK_R_IB -> COMPARE_ADD          
+ 105                  22                9410          INCREMENT_B -> B_LOOP          
+  86                  25                1520          COMPARE_ADD -> BREAK_B          
+  85                  26                1005          COMPARE_ADD -> UPDATE_SUB          
+  84                  27                3194          COMPARE_ADD -> UPDATE_ADD          
+ 108                  29                1520          BREAK_B -> INCREMENT_I          
+  94                  31                1005          UPDATE_SUB -> CARRY_LOOP          
+  91                  33                3194          UPDATE_ADD -> INCREMENT_B          
+  97                  36                1005          CARRY_LOOP -> INCREMENT_B          
+    Uncovered States :
+    ------------------
+                   State
+                   -----
+             BREAK_CARRY
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  43                   2          INIT -> IDLE        
+  43                   4          MAIN_LOOP -> IDLE   
+  43                   8          CHECK_RI -> IDLE    
+  43                  11          INCREMENT_I -> IDLE 
+  43                  14          B_LOOP -> IDLE      
+  43                  17          CHECK_BOUNDS -> IDLE
+  43                  21          CHECK_R_IB -> IDLE  
+ 104                  23          INCREMENT_B -> INCREMENT_I
+  43                  24          INCREMENT_B -> IDLE 
+  43                  28          COMPARE_ADD -> IDLE 
+  43                  30          BREAK_B -> IDLE     
+  43                  32          UPDATE_SUB -> IDLE  
+  90                  34          UPDATE_ADD -> INCREMENT_I
+  43                  35          UPDATE_ADD -> IDLE  
+  43                  37          CARRY_LOOP -> IDLE  
+ 101                  38          BREAK_CARRY -> INCREMENT_B
+  43                  39          BREAK_CARRY -> IDLE 
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                  16        15         1    93.75%
+        FSM Transitions             40        23        17    57.50%
+
+
+Total Coverage By Instance (filtered view): 75.62%
+

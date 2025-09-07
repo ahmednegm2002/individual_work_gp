@@ -1,0 +1,831 @@
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/decomp_inst
+=== Design Unit: work.decompose
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/carry_inst/shl8_inst
+=== Design Unit: work.SHL8
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+    Toggles                         32         4        28    12.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/carry_inst
+=== Design Unit: work.carry_prop
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      14        14         0   100.00%
+    Toggles                         32         4        28    12.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[8]/cmov_inst/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[8]/cmov_inst/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[8]/cmov_inst/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[7]/cmov_inst/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[7]/cmov_inst/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[7]/cmov_inst/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[6]/cmov_inst/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[6]/cmov_inst/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[6]/cmov_inst/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[5]/cmov_inst/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[5]/cmov_inst/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[5]/cmov_inst/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[4]/cmov_inst/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[4]/cmov_inst/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[4]/cmov_inst/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[3]/cmov_inst/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[3]/cmov_inst/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[3]/cmov_inst/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[2]/cmov_inst/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[2]/cmov_inst/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[2]/cmov_inst/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[1]/cmov_inst/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[1]/cmov_inst/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/cmov_chain[1]/cmov_inst/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        31         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/base_rom_instances[7]/rom_inst
+=== Design Unit: work.base_rom1
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     774       774         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/base_rom_instances[6]/rom_inst
+=== Design Unit: work.base_rom1
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     774       774         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/base_rom_instances[5]/rom_inst
+=== Design Unit: work.base_rom1
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     774       774         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/base_rom_instances[4]/rom_inst
+=== Design Unit: work.base_rom1
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     774       774         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/base_rom_instances[3]/rom_inst
+=== Design Unit: work.base_rom1
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     774       774         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/base_rom_instances[2]/rom_inst
+=== Design Unit: work.base_rom1
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     774       774         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/base_rom_instances[1]/rom_inst
+=== Design Unit: work.base_rom1
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     774       774         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/base_rom_instances[0]/rom_inst
+=== Design Unit: work.base_rom1
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     774       774         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/shl_inst
+=== Design Unit: work.SHL8
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+    Toggles                         16        16         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/eq1
+=== Design Unit: work.equal
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+    Toggles                         96        84        12    87.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/eq2
+=== Design Unit: work.equal
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+    Toggles                         96        84        12    87.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/eq3
+=== Design Unit: work.equal
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+    Toggles                         96        84        12    87.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/eq4
+=== Design Unit: work.equal
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+    Toggles                         96        84        12    87.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/eq5
+=== Design Unit: work.equal
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+    Toggles                         96        84        12    87.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/eq6
+=== Design Unit: work.equal
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+    Toggles                         96        84        12    87.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/eq7
+=== Design Unit: work.equal
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+    Toggles                         96        84        12    87.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/eq8
+=== Design Unit: work.equal
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+    Toggles                         96        84        12    87.50%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/copy_yplusx
+=== Design Unit: work.fe_copy
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/copy_yminusx
+=== Design Unit: work.fe_copy
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/neg_xy2d
+=== Design Unit: work.fe_neg
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/final_cmov/fe_cmov_yplusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      41        41         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/final_cmov/fe_cmov_yminusx
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      41        41         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst/final_cmov/fe_cmov_xy2d
+=== Design Unit: work.fe_cmov
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      41        41         0   100.00%
+    Toggles                         64        64         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/select_inst
+=== Design Unit: work.select
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Statements                       3         3         0   100.00%
+    Toggles                         66        58         8    87.87%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/add_YpX1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       660       620    51.56%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/sub_YmX1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/mul_A
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/mul_B
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/mul_C
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/add_D
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       640       640    50.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/sub_X3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/add_Y3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       660       620    51.56%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/add_xy2d3
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       660       620    51.56%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_madd_inst/sub_T3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p1p1_to_p3_inst/mul_X
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p1p1_to_p3_inst/mul_Y
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p1p1_to_p3_inst/mul_Z
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p1p1_to_p3_inst/mul_T
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p3_to_p2/u_fe_copy1
+=== Design Unit: work.fe_copy
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p3_to_p2/u_fe_copy2
+=== Design Unit: work.fe_copy
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p3_to_p2/u_fe_copy3
+=== Design Unit: work.fe_copy
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_sq_inst1
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     128       128         0   100.00%
+    Toggles                      11072     10680       392    96.45%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_sq_inst2
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     128       128         0   100.00%
+    Toggles                      11072     10680       392    96.45%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_sq2_inst
+=== Design Unit: work.fe_sq2
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     138       138         0   100.00%
+    Toggles                      11072     10680       392    96.45%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_add_inst1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       660       620    51.56%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_sq_inst3
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     128       128         0   100.00%
+    Toggles                      11072     10720       352    96.82%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_add_inst2
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       660       620    51.56%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_sub_inst1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_sub_inst2
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p3_dbl_inst/u_ge_p2_dbl/fe_sub_inst3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p1p1_to_p2_inst/fe_mul_inst0
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p1p1_to_p2_inst/fe_mul_inst1
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p1p1_to_p2_inst/fe_mul_inst2
+=== Design Unit: work.fe_mul
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_sq_inst1
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     128       128         0   100.00%
+    Toggles                      11072     10680       392    96.45%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_sq_inst2
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     128       128         0   100.00%
+    Toggles                      11072     10680       392    96.45%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_sq2_inst
+=== Design Unit: work.fe_sq2
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     138       138         0   100.00%
+    Toggles                      11072     10680       392    96.45%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_add_inst1
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       660       620    51.56%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_sq_inst3
+=== Design Unit: work.fe_sq
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     128       128         0   100.00%
+    Toggles                      11072     10718       354    96.80%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_add_inst2
+=== Design Unit: work.fe_add
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       660       620    51.56%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_sub_inst1
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_sub_inst2
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut/ge_p2_dbl_inst/fe_sub_inst3
+=== Design Unit: work.fe_sub
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new/dut
+=== Design Unit: work.ge_scalarmult_base
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        88        81         7    92.04%
+    Conditions                       4         4         0   100.00%
+    FSM States                      26        26         0   100.00%
+    FSM Transitions                 52        28        24    53.84%
+    Statements                     125       125         0   100.00%
+    Toggles                         92        89         3    96.73%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new
+=== Design Unit: work.ge_scalarmult_base_dpi_tb_new
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        13         9         4    69.23%
+    Conditions                       6         3         3    50.00%
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          4        na        na        na
+            Covergroup Bins         18        18         0   100.00%
+    Statements                      79        74         5    93.67%
+    Toggles                        138        42        96    30.43%
+
+=================================================================================
+=== Instance: /ge_scalarmult_base_dpi_tb_new_sv_unit
+=== Design Unit: work.ge_scalarmult_base_dpi_tb_new_sv_unit
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        24        13        11    54.16%
+    Conditions                       3         0         3     0.00%
+    Statements                      48        34        14    70.83%
+
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 83.87%
+

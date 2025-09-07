@@ -1,0 +1,2 @@
+var g_data = {"5":["work.bi_constants_rom",89.08,1],"7":["work.fe_add",75.78,1],"10":["work.fe_mul",99.82,1],"14":["work.fe_sq",99.12,1],"15":["work.fe_sq2",99.08,1],"8":["work.fe_sub",100.00,1],"3":["work.ge_double_scalarmult",94.80,1],"1":["work.ge_double_scalarmult_dpi_tb_new_sv_unit",25.07,1],"4":["work.slide_rtl",85.31,1]};
+processDuLinks(g_data);

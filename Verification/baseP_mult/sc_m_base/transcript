@@ -1,0 +1,542 @@
+# do run_ge_scalarmult_base_dpi_tb.do
+# ../../fe_modules
+# ../../others
+# ../../ge_modules
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:01 on Jun 09,2025
+# vlog -sv -dpiheader dpiheader.h ge_scalarmult_base_dpi_tb.sv 
+# -- Compiling package ge_scalarmult_base_dpi_tb_sv_unit
+# -- Compiling module ge_scalarmult_base_dpi_tb
+# 
+# Top level modules:
+# 	ge_scalarmult_base_dpi_tb
+# End time: 00:51:01 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:01 on Jun 09,2025
+# vlog -sv ge_scaler_mult_base.sv 
+# -- Compiling module ge_scalarmult_base
+# 
+# Top level modules:
+# 	ge_scalarmult_base
+# End time: 00:51:01 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:01 on Jun 09,2025
+# vlog -sv base_rom1.sv 
+# -- Compiling module base_rom1
+# 
+# Top level modules:
+# 	base_rom1
+# End time: 00:51:01 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:01 on Jun 09,2025
+# vlog -sv ../../others/carry_prop.sv 
+# -- Compiling module carry_prop
+# 
+# Top level modules:
+# 	carry_prop
+# End time: 00:51:01 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:01 on Jun 09,2025
+# vlog -sv ../../others/decompose.sv 
+# -- Compiling module decompose
+# 
+# Top level modules:
+# 	decompose
+# End time: 00:51:01 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:01 on Jun 09,2025
+# vlog -sv ../../others/select.sv 
+# -- Compiling module select
+# 
+# Top level modules:
+# 	select
+# End time: 00:51:02 on Jun 09,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:02 on Jun 09,2025
+# vlog -sv ../../others/cmov.sv 
+# -- Compiling module cmov
+# 
+# Top level modules:
+# 	cmov
+# End time: 00:51:02 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:02 on Jun 09,2025
+# vlog -sv ../../others/SHL8.sv 
+# -- Compiling module SHL8
+# 
+# Top level modules:
+# 	SHL8
+# End time: 00:51:02 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:02 on Jun 09,2025
+# vlog -sv ../../others/negative.v 
+# -- Compiling module negative
+# 
+# Top level modules:
+# 	negative
+# End time: 00:51:02 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:02 on Jun 09,2025
+# vlog -sv ../../others/equal.v 
+# -- Compiling module equal
+# 
+# Top level modules:
+# 	equal
+# End time: 00:51:02 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:02 on Jun 09,2025
+# vlog -sv ../../ge_modules/ge_madd.sv 
+# -- Compiling module ge_madd
+# 
+# Top level modules:
+# 	ge_madd
+# End time: 00:51:02 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:02 on Jun 09,2025
+# vlog -sv ../../ge_modules/ge_msub.sv 
+# -- Compiling module ge_msub
+# 
+# Top level modules:
+# 	ge_msub
+# End time: 00:51:02 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:02 on Jun 09,2025
+# vlog -sv ../../ge_modules/ge_p3_to_p2.sv 
+# -- Compiling module ge_p3_to_p2
+# 
+# Top level modules:
+# 	ge_p3_to_p2
+# End time: 00:51:02 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:03 on Jun 09,2025
+# vlog -sv ../../ge_modules/ge_p3_dbl.sv 
+# -- Compiling module ge_p3_dbl
+# 
+# Top level modules:
+# 	ge_p3_dbl
+# End time: 00:51:03 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:03 on Jun 09,2025
+# vlog -sv ../../ge_modules/ge_add.sv 
+# -- Compiling module ge_add
+# 
+# Top level modules:
+# 	ge_add
+# End time: 00:51:03 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:03 on Jun 09,2025
+# vlog ../../ge_modules/ge_p1p1_to_p3.v 
+# -- Compiling module ge_p1p1_to_p3
+# 
+# Top level modules:
+# 	ge_p1p1_to_p3
+# End time: 00:51:03 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:03 on Jun 09,2025
+# vlog ../../ge_modules/ge_p1p1_to_p2.v 
+# -- Compiling module ge_p1p1_to_p2
+# 
+# Top level modules:
+# 	ge_p1p1_to_p2
+# End time: 00:51:03 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:03 on Jun 09,2025
+# vlog ../../ge_modules/ge_p2_dbl.v 
+# -- Compiling module ge_p2_dbl
+# 
+# Top level modules:
+# 	ge_p2_dbl
+# End time: 00:51:03 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:03 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_cmov.sv 
+# -- Compiling module fe_cmov
+# 
+# Top level modules:
+# 	fe_cmov
+# End time: 00:51:03 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:03 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_neg.sv 
+# -- Compiling module fe_neg
+# 
+# Top level modules:
+# 	fe_neg
+# End time: 00:51:03 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:04 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_tobytes.sv 
+# -- Compiling module fe_tobytes
+# 
+# Top level modules:
+# 	fe_tobytes
+# End time: 00:51:04 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:04 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_mul_modified.sv 
+# -- Compiling module fe_mul
+# 
+# Top level modules:
+# 	fe_mul
+# End time: 00:51:04 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:04 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_add.sv 
+# -- Compiling module fe_add
+# 
+# Top level modules:
+# 	fe_add
+# End time: 00:51:04 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:04 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_copy.sv 
+# -- Compiling module fe_copy
+# 
+# Top level modules:
+# 	fe_copy
+# End time: 00:51:04 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:04 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_sub.sv 
+# -- Compiling module fe_sub
+# 
+# Top level modules:
+# 	fe_sub
+# End time: 00:51:04 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:04 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_sq2.sv 
+# -- Compiling module fe_sq2
+# 
+# Top level modules:
+# 	fe_sq2
+# End time: 00:51:04 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 00:51:04 on Jun 09,2025
+# vlog -sv ../../fe_modules/fe_sq.sv 
+# -- Compiling module fe_sq
+# 
+# Top level modules:
+# 	fe_sq
+# End time: 00:51:04 on Jun 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -sv_lib dpi work.ge_scalarmult_base_dpi_tb 
+# Start time: 00:51:05 on Jun 09,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# //  Questa Sim-64
+# //  Version 2024.1 win64 Feb  1 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.ge_scalarmult_base_dpi_tb_sv_unit(fast)
+# Loading work.ge_scalarmult_base_dpi_tb(fast)
+# Loading work.fe_mul(fast)
+# Loading work.fe_sq(fast)
+# Loading work.fe_sq2(fast)
+# Loading work.fe_add(fast)
+# Loading work.fe_sub(fast)
+# Loading .\dpi.dll
+# 
+# Starting Test Case 0 (scalar 1): scalar = 0d0c0b0af0debc9a78563412000000e5d4c3b2a50000005a4b3c2d1e0f070301
+# 
+# Test Case 0 (scalar 1) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: ffed425dfff0bc4900500a5c00161475ff1c79d9ff52057500b2d7dfff172c96ff9878f800db0efa
+# Y: 007ed8e0fe6e4ab900723b7a0108895100dc9ad801b66db4ffb81835fe1d58ff0019fecfffbc6bd7
+# Z: 008dac9e016cada9ff3a881d01503a6300188053fffdac48ff6bc84f013dad47ff8cece1ff493c02
+# T: 00d3fd2f01ce1892ffb4757dfebcefb1ff202d6bfe0365d500cd41990187370dffd0f83afeec6d85
+# Golden Model Output:
+# X: ffed425dfff0bc4900500a5c00161475ff1c79d9ff52057500b2d7dfff172c96ff9878f800db0efa
+# Y: 007ed8e0fe6e4ab900723b7a0108895100dc9ad801b66db4ffb81835fe1d58ff0019fecfffbc6bd7
+# Z: 008dac9e016cada9ff3a881d01503a6300188053fffdac48ff6bc84f013dad47ff8cece1ff493c02
+# T: 00d3fd2f01ce1892ffb4757dfebcefb1ff202d6bfe0365d500cd41990187370dffd0f83afeec6d85
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 1 (scalar 2): scalar = 0000000000000000000000000000000000000000000000000000000000000000
+# 
+# Test Case 1 (scalar 2) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+# Y: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# Z: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# T: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+# Golden Model Output:
+# X: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+# Y: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# Z: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# T: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 2 (scalar 3): scalar = efffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+# 
+# Test Case 2 (scalar 3) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: 00645e2cff90ce3e0075c0b90032b997ff961d2b00daf598007ea58cff79d911ffaed901fe7b2010
+# Y: ffc2e879ffde729d00687464ff37818c00db4c6b00645a72ffb5dfbb00c71295ffe408f0fff46edc
+# Z: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# T: 00504b560140a4ffff2b009400289479ff44e423fe48c47aff988470ff94ada700257a67ff95b340
+# Golden Model Output:
+# X: 00645e2cff90ce3e0075c0b90032b997ff961d2b00daf598007ea58cff79d911ffaed901fe7b2010
+# Y: ffc2e879ffde729d00687464ff37818c00db4c6b00645a72ffb5dfbb00c71295ffe408f0fff46edc
+# Z: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# T: 00504b560140a4ffff2b009400289479ff44e423fe48c47aff988470ff94ada700257a67ff95b340
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 3 (scalar 4): scalar = ef00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00
+# 
+# Test Case 3 (scalar 4) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: ff7a914701bec550000869af0064f6c2ff6e2566fefba129ffaa4260fed59d8100c785fd01408961
+# Y: 006e086ffe95867900bb3969fe0f3340ff76a2d500f32388ffc5b8a1003995f1ff52941afe1e11fc
+# Z: ff43f4c100e468360042b4fa0086700dff7be8be016926e0004fe6b2ff9c1ae6ffde3f56fe240e22
+# T: ffbfdca2ff524adc008a2007005ab86400444c3f010894beffea24dbfe8b8812ff9a8555ff07c35b
+# Golden Model Output:
+# X: ff7a914701bec550000869af0064f6c2ff6e2566fefba129ffaa4260fed59d8100c785fd01408961
+# Y: 006e086ffe95867900bb3969fe0f3340ff76a2d500f32388ffc5b8a1003995f1ff52941afe1e11fc
+# Z: ff43f4c100e468360042b4fa0086700dff7be8be016926e0004fe6b2ff9c1ae6ffde3f56fe240e22
+# T: ffbfdca2ff524adc008a2007005ab86400444c3f010894beffea24dbfe8b8812ff9a8555ff07c35b
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 4 (scalar 5): scalar = 1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100
+# 
+# Test Case 4 (scalar 5) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: 0039b241fee69f6aff22d2f7ffc24d1800e4450efef6c2c8ffaa5be2015acef5ffceb54fffdb6016
+# Y: 0035e1d9001fd4d8ff11aece01f208d8ff9e174bff5c3ea600bd609cfff3f5c1000fa38b0026aeda
+# Z: 003f2c60007bcfbbffe6f548ffff64be00ccb785fe529e8affa0febfff3518f1ff5b3cbe018d7508
+# T: ff0d79e7ff7ecfec00db43ee01964438ff502d14fe4bed7cff3769180195955f0043dd0d00f67123
+# Golden Model Output:
+# X: 0039b241fee69f6aff22d2f7ffc24d1800e4450efef6c2c8ffaa5be2015acef5ffceb54fffdb6016
+# Y: 0035e1d9001fd4d8ff11aece01f208d8ff9e174bff5c3ea600bd609cfff3f5c1000fa38b0026aeda
+# Z: 003f2c60007bcfbbffe6f548ffff64be00ccb785fe529e8affa0febfff3518f1ff5b3cbe018d7508
+# T: ff0d79e7ff7ecfec00db43ee01964438ff502d14fe4bed7cff3769180195955f0043dd0d00f67123
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 5 (scalar 6): scalar = 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+# 
+# Test Case 5 (scalar 6) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: fff11437010a05dcff90d97e00b7c21d00e899860015b032ffc8f6a3ff17a358ff19902bff0e7de0
+# Y: 006977d9ff0427fb00ef3a98ffb611d5ff304271ff003d0500d98e890119d7e5ff6a369d017c0957
+# Z: fffead29fe327b9600fecabefedf7148ff2ed36c006901a7ff92cd3500a3700cff649bb70000ba05
+# T: 00ca304000aa1b7b00258bac006e03bb00136fcd0098c008ff4446e9fead085b00234fb8fff3cc75
+# Golden Model Output:
+# X: fff11437010a05dcff90d97e00b7c21d00e899860015b032ffc8f6a3ff17a358ff19902bff0e7de0
+# Y: 006977d9ff0427fb00ef3a98ffb611d5ff304271ff003d0500d98e890119d7e5ff6a369d017c0957
+# Z: fffead29fe327b9600fecabefedf7148ff2ed36c006901a7ff92cd3500a3700cff649bb70000ba05
+# T: 00ca304000aa1b7b00258bac006e03bb00136fcd0098c008ff4446e9fead085b00234fb8fff3cc75
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 6 (scalar 7): scalar = 91807f6e5d4c3b2a1908f7e6d5c4b3a2908f7e6d5c4b3a291807f6e5d4c3b2a1
+# 
+# Test Case 6 (scalar 7) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: 00071dd3006c430100617aebffea6859ffb2d4ccff72a748ff969d05004cf4e9ffc4aecf0173b917
+# Y: 00687765fe82b9f60062d644ff70adc0ff9387b5005f613400158abefe319a40009c6064fffe06c7
+# Z: 0078d82cfe96861a00750c86ffeb476bff13eb6700a489db00a42f340175fd6efff821e4ff769fb6
+# T: ff479c930106dd26ffcc58a3ff81209b001b490dfeb64948ff8926e8fe65147a001891ea0165cf8c
+# Golden Model Output:
+# X: 00071dd3006c430100617aebffea6859ffb2d4ccff72a748ff969d05004cf4e9ffc4aecf0173b917
+# Y: 00687765fe82b9f60062d644ff70adc0ff9387b5005f613400158abefe319a40009c6064fffe06c7
+# Z: 0078d82cfe96861a00750c86ffeb476bff13eb6700a489db00a42f340175fd6efff821e4ff769fb6
+# T: ff479c930106dd26ffcc58a3ff81209b001b490dfeb64948ff8926e8fe65147a001891ea0165cf8c
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 7 (scalar 8): scalar = 0000000000000000000000000000000000000000000000000000000000000001
+# 
+# Test Case 7 (scalar 8) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: ff9ba1d4006f31c2ff8a3f47ffcd46690069e2d5ff250a68ff815a74008626ef005126ff0184dff0
+# Y: ffc2e879ffde729d00687464ff37818c00db4c6b00645a72ffb5dfbb00c71295ffe408f0fff46edc
+# Z: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# T: ffafb4aafebf5b0100d4ff6cffd76b8700bb1bdd01b73b8600677b90006b5259ffda8599006a4cc0
+# Golden Model Output:
+# X: ff9ba1d4006f31c2ff8a3f47ffcd46690069e2d5ff250a68ff815a74008626ef005126ff0184dff0
+# Y: ffc2e879ffde729d00687464ff37818c00db4c6b00645a72ffb5dfbb00c71295ffe408f0fff46edc
+# Z: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# T: ffafb4aafebf5b0100d4ff6cffd76b8700bb1bdd01b73b8600677b90006b5259ffda8599006a4cc0
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 8 (scalar 9): scalar = ff00000000000000000000000000000000000000000000000000000000000000
+# 
+# Test Case 8 (scalar 9) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: ffbe88b2007b6acaff8de23f0145fa3200dcd521017e328eff18cf5101eaab41ffd7a1a1fe5aee0c
+# Y: ff8b46f900b940ef00d61610ff0948f3007d1066ff18140eff0a4d2afe232b2eff89ded2ffcb3836
+# Z: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# T: ff43fbc4febd3470009dda85011fe8c100f53b0900cd925800279a19fe0c41d000e784f5feb7d206
+# Golden Model Output:
+# X: ffbe88b2007b6acaff8de23f0145fa3200dcd521017e328eff18cf5101eaab41ffd7a1a1fe5aee0c
+# Y: ff8b46f900b940ef00d61610ff0948f3007d1066ff18140eff0a4d2afe232b2eff89ded2ffcb3836
+# Z: ffb3a29700d60f45ff02917dff0561f0ff121f86ff7d710e00a357aafff8d73a005d0b2cfff18a93
+# T: ff43fbc4febd3470009dda85011fe8c100f53b0900cd925800279a19fe0c41d000e784f5feb7d206
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 9 (scalar 10): scalar = 00000000000000000000000000000000aa000000000000000000000000000000
+# 
+# Test Case 9 (scalar 10) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: ff04750901f9075d003185ccfec8c185ff8a341efead5fc2ffc73c9300e4def0ff294bf301ec4b77
+# Y: ff9e14cbffc78474ff1e80ef006c84c9ff7e6a1501b4c085ff0e3863febf5cbbff1bb76ffeb3d1b6
+# Z: 007294e8feab3ff4ffc5b77affb7d415ff5145dcfff320b400297d68fefde46b00b8ea7a01204bf4
+# T: 00fc399efef6d0d6ffefb6edfe000aa200df86a9ff8f30ce00d79049005023f7ffe62c6cfeafcd3a
+# Golden Model Output:
+# X: ff04750901f9075d003185ccfec8c185ff8a341efead5fc2ffc73c9300e4def0ff294bf301ec4b77
+# Y: ff9e14cbffc78474ff1e80ef006c84c9ff7e6a1501b4c085ff0e3863febf5cbbff1bb76ffeb3d1b6
+# Z: 007294e8feab3ff4ffc5b77affb7d415ff5145dcfff320b400297d68fefde46b00b8ea7a01204bf4
+# T: 00fc399efef6d0d6ffefb6edfe000aa200df86a9ff8f30ce00d79049005023f7ffe62c6cfeafcd3a
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 10 (scalar 11): scalar = 5555555555555555555555555555555555555555555555555555555555555555
+# 
+# Test Case 10 (scalar 11) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: 00423b12fe74f772ff701f4201485524ff09052fff0cfb73008f7cc900e8f9e1ff1ca2b4fe36a618
+# Y: 00da1798017800b3000abac20002a583ff6d92f7feafd7a3ff24f46a00c2aee100a9466aff06771e
+# Z: 00dfbf0300a1d7a4ffd3a7be0069cdc1ffac72ca01f3705c00cb90d7001b2bae003134c7ff6af8b0
+# T: ff278abefff86e5bffeeba240088e8f1003ed872ffd8150eff08c64d00a781c1ff0ccdc301a33a66
+# Golden Model Output:
+# X: 00423b12fe74f772ff701f4201485524ff09052fff0cfb73008f7cc900e8f9e1ff1ca2b4fe36a618
+# Y: 00da1798017800b3000abac20002a583ff6d92f7feafd7a3ff24f46a00c2aee100a9466aff06771e
+# Z: 00dfbf0300a1d7a4ffd3a7be0069cdc1ffac72ca01f3705c00cb90d7001b2bae003134c7ff6af8b0
+# T: ff278abefff86e5bffeeba240088e8f1003ed872ffd8150eff08c64d00a781c1ff0ccdc301a33a66
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 11 (scalar 12): scalar = 0f1e2d3c4b5a69788796a5b4c3d2e1f0efcdab8967452301f0debc9a78563412
+# 
+# Test Case 11 (scalar 12) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: ff27c96afe1a881dff5b5901fe646873ffe48ac6fed14ae200d5e768ff98e0180082f7560149fcbc
+# Y: ff0bc87600194532ff8f4815ff22bcd8ff64e358014d868b002a23bc017a0ac7ff98101d007f52e3
+# Z: 00bfc6b2001471ef0041fa99ffc14711ff4c2c6dffbe3d72ff228563014aec0eff7cacb8fe59e4c2
+# T: 00547585fec4a03c00c7093700463f1cff8ea14afe572f2effd55625ffb758e200742ee9fefaf961
+# Golden Model Output:
+# X: ff27c96afe1a881dff5b5901fe646873ffe48ac6fed14ae200d5e768ff98e0180082f7560149fcbc
+# Y: ff0bc87600194532ff8f4815ff22bcd8ff64e358014d868b002a23bc017a0ac7ff98101d007f52e3
+# Z: 00bfc6b2001471ef0041fa99ffc14711ff4c2c6dffbe3d72ff228563014aec0eff7cacb8fe59e4c2
+# T: 00547585fec4a03c00c7093700463f1cff8ea14afe572f2effd55625ffb758e200742ee9fefaf961
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 12 (scalar 13): scalar = 8000000000000000000000000000000000000000000000000000000000000080
+# 
+# Test Case 12 (scalar 13) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: 00099d6c009a1f000042bb40fe1382e80053c12600dc45ffff617313014bf8f100c58b07ff3145e9
+# Y: ff6c26ac011643a0ff7fa06d005c5026007d04ddfe9a2091ff2562f6ff1dcf18fff3672c00eeac65
+# Z: 0094070a01b2076bff79c424fed3bb8dff72d79401aaca8100c2ab35fe957e4d00c1c6a7001c7c1c
+# T: fff4e97dfe0e17a9ffcd43d701ffab09ff621052fec5c0a3ffa3508900a3c549ffcef758ff6cc91e
+# Golden Model Output:
+# X: 00099d6c009a1f000042bb40fe1382e80053c12600dc45ffff617313014bf8f100c58b07ff3145e9
+# Y: ff6c26ac011643a0ff7fa06d005c5026007d04ddfe9a2091ff2562f6ff1dcf18fff3672c00eeac65
+# Z: 0094070a01b2076bff79c424fed3bb8dff72d79401aaca8100c2ab35fe957e4d00c1c6a7001c7c1c
+# T: fff4e97dfe0e17a9ffcd43d701ffab09ff621052fec5c0a3ffa3508900a3c549ffcef758ff6cc91e
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 13 (scalar 14): scalar = effefdfcfbfaf9f8f7f6f5f4f3f2f1f0fffefdfcfbfaf9f8f7f6f5f4f3f2f1f0
+# 
+# Test Case 13 (scalar 14) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: 00123f17fe4d4f22ff241cdb0046dd1d00c2ab7e0010a32dffe1e932fe4941a1ff1bb865ffac8209
+# Y: ff09192fffee5d27005d37d9013b5b50ff9d4dc901c752f50035012b00765a29ffe2740501bf0007
+# Z: 008c187dfe5d42e700565e230166fdfe008e672301d1c650ffe0a7c9016577c4001a8bda01721111
+# T: ff3dd32901e480baff7922eeff1f579fff11674200f3daa600483bc801ff224000943801feafa371
+# Golden Model Output:
+# X: 00123f17fe4d4f22ff241cdb0046dd1d00c2ab7e0010a32dffe1e932fe4941a1ff1bb865ffac8209
+# Y: ff09192fffee5d27005d37d9013b5b50ff9d4dc901c752f50035012b00765a29ffe2740501bf0007
+# Z: 008c187dfe5d42e700565e230166fdfe008e672301d1c650ffe0a7c9016577c4001a8bda01721111
+# T: ff3dd32901e480baff7922eeff1f579fff11674200f3daa600483bc801ff224000943801feafa371
+# PASS: RTL matches golden model
+# 
+# 
+# Starting Test Case 14 (scalar 15): scalar = 000102030405060708090a0b0c0d0e0f000102030405060708090a0b0c0d0e0f
+# 
+# Test Case 14 (scalar 15) Complete:
+# Execution time: 2735 ns (273 clock cycles)
+# RTL Output:
+# X: 005528e6fee16d6fff37b527ff55145500ee177dfe934b6600d1a75f01e39ba2001166b00030c6ed
+# Y: ffb3027b00dc6491ff16ef3300e330aeff1d17b9006425a8009b8fb0fe1ddc34ff34bf46fee59394
+# Z: ff6f964fff1740f0ff4b24ddff772ccf00d375a4ff2f6ff400595b6a0108625fff2ad0ae015161bb
+# T: 006ee9fb017fc68d00a91f5aff4f0cdbff0b5e82ff4b1666ff63dbdbffbe5d59fff2867c0073dedd
+# Golden Model Output:
+# X: 005528e6fee16d6fff37b527ff55145500ee177dfe934b6600d1a75f01e39ba2001166b00030c6ed
+# Y: ffb3027b00dc6491ff16ef3300e330aeff1d17b9006425a8009b8fb0fe1ddc34ff34bf46fee59394
+# Z: ff6f964fff1740f0ff4b24ddff772ccf00d375a4ff2f6ff400595b6a0108625fff2ad0ae015161bb
+# T: 006ee9fb017fc68d00a91f5aff4f0cdbff0b5e82ff4b1666ff63dbdbffbe5d59fff2867c0073dedd
+# PASS: RTL matches golden model
+# 
+# 
+# ========== Test Summary ==========
+# Total tests: 15
+# Passed: 15
+# Failed: 0
+# ================================
+# 
+# ** Note: $finish    : ge_scalarmult_base_dpi_tb.sv(120)
+#    Time: 44800 ns  Iteration: 0  Instance: /ge_scalarmult_base_dpi_tb
+# End time: 00:51:07 on Jun 09,2025, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

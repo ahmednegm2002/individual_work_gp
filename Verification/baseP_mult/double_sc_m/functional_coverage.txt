@@ -1,0 +1,626 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new_sv_unit
+=== Design Unit: work.ge_double_scalarmult_dpi_tb_new_sv_unit
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      3        na        na    65.41%
+        Coverpoints/Crosses         16        na        na        na
+            Covergroup Bins         97        47        50    48.45%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /ge_double_scalarmult_dpi_tb_new_sv_unit/coverage_collector/cg_scalars 
+                                                       45.33%        100          -    Uncovered            
+    covered/total bins:                                    10         35          -                      
+    missing/total bins:                                    25         35          -                      
+    % Hit:                                             28.57%        100          -                      
+    Coverpoint cp_a                                    60.00%        100          -    Uncovered            
+        covered/total bins:                                 3          5          -                      
+        missing/total bins:                                 2          5          -                      
+        % Hit:                                         60.00%        100          -                      
+    Coverpoint cp_b                                    60.00%        100          -    Uncovered            
+        covered/total bins:                                 3          5          -                      
+        missing/total bins:                                 2          5          -                      
+        % Hit:                                         60.00%        100          -                      
+    Cross cross_ab                                     16.00%        100          -    Uncovered            
+        covered/total bins:                                 4         25          -                      
+        missing/total bins:                                21         25          -                      
+        % Hit:                                         16.00%        100          -                      
+ Covergroup instance \/ge_double_scalarmult_dpi_tb_new_sv_unit::coverage_collector::cg_scalars  
+                                                       45.33%        100          -    Uncovered            
+    covered/total bins:                                    10         35          -                      
+    missing/total bins:                                    25         35          -                      
+    % Hit:                                             28.57%        100          -                      
+    Coverpoint cp_a                                    60.00%        100          -    Uncovered            
+        covered/total bins:                                 3          5          -                      
+        missing/total bins:                                 2          5          -                      
+        % Hit:                                         60.00%        100          -                      
+        bin zero                                         7634          1          -    Covered              
+        bin small_vals                                   1031          1          -    Covered              
+        bin medium_vals                                     0          1          -    ZERO                 
+        bin large_vals                                  26761          1          -    Covered              
+        bin max                                             0          1          -    ZERO                 
+    Coverpoint cp_b                                    60.00%        100          -    Uncovered            
+        covered/total bins:                                 3          5          -                      
+        missing/total bins:                                 2          5          -                      
+        % Hit:                                         60.00%        100          -                      
+        bin zero                                        10873          1          -    Covered              
+        bin small_vals                                   1031          1          -    Covered              
+        bin medium_vals                                     0          1          -    ZERO                 
+        bin large_vals                                  23522          1          -    Covered              
+        bin max                                             0          1          -    ZERO                 
+    Cross cross_ab                                     16.00%        100          -    Uncovered            
+        covered/total bins:                                 4         25          -                      
+        missing/total bins:                                21         25          -                      
+        % Hit:                                         16.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <large_vals,large_vals>                 23522          1          -    Covered              
+            bin <small_vals,small_vals>                  1031          1          -    Covered              
+            bin <large_vals,zero>                        3239          1          -    Covered              
+            bin <zero,zero>                              7634          1          -    Covered              
+            bin <max,*>                                     0          1          5    ZERO                 
+            bin <medium_vals,*>                             0          1          5    ZERO                 
+            bin <*,max>                                     0          1          5    ZERO                 
+            bin <*,medium_vals>                             0          1          5    ZERO                 
+            bin <small_vals,large_vals>                     0          1          1    ZERO                 
+            bin <zero,large_vals>                           0          1          1    ZERO                 
+            bin <large_vals,small_vals>                     0          1          1    ZERO                 
+            bin <zero,small_vals>                           0          1          1    ZERO                 
+            bin <small_vals,zero>                           0          1          1    ZERO                 
+ TYPE /ge_double_scalarmult_dpi_tb_new_sv_unit/coverage_collector/cg_ec_functional 
+                                                       73.12%        100          -    Uncovered            
+    covered/total bins:                                    24         42          -                      
+    missing/total bins:                                    18         42          -                      
+    % Hit:                                             57.14%        100          -                      
+    Coverpoint cp_scalar_doubling                     100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin doubling                                     5222          1          -    Covered              
+        bin non_doubling                                34395          1          -    Covered              
+    Coverpoint cp_scalar_negation                      50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin negation                                        0          1          -    ZERO                 
+        bin non_negation                                39617          1          -    Covered              
+    Coverpoint cp_scalar_overflow                     100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin overflow                                     4191          1          -    Covered              
+        bin no_overflow                                 35426          1          -    Covered              
+    Coverpoint cp_scalar_size                          50.00%        100          -    Uncovered            
+        covered/total bins:                                 2          4          -                      
+        missing/total bins:                                 2          4          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin both_small_b                                11904          1          -    Covered              
+        bin both_large_b                                27713          1          -    Covered              
+        bin mixed_b                                         0          1          -    ZERO                 
+        bin normal_b                                        0          1          -    ZERO                 
+    Coverpoint cp_point_infinity                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin at_infinity                                  2210          1          -    Covered              
+        bin finite_point                                37407          1          -    Covered              
+    Coverpoint cp_coordinate_extremes                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin has_extremes                                34226          1          -    Covered              
+        bin normal_range                                 5391          1          -    Covered              
+    Coverpoint cp_hamming_weight                       75.00%        100          -    Uncovered            
+        covered/total bins:                                 3          4          -                      
+        missing/total bins:                                 1          4          -                      
+        % Hit:                                         75.00%        100          -                      
+        bin low_weight                                  12856          1          -    Covered              
+        bin med_low_weight                              12869          1          -    Covered              
+        bin med_high_weight                             13892          1          -    Covered              
+        bin high_weight                                     0          1          -    ZERO                 
+    Cross cross_doubling_point                         75.00%        100          -    Uncovered            
+        covered/total bins:                                 3          4          -                      
+        missing/total bins:                                 1          4          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin doubling_finite                          5222          1          -    Covered              
+            bin doubling_infinity                           0          1          -    ZERO                 
+            bin <non_doubling,finite_point>             32185          1          -    Covered              
+            bin <non_doubling,at_infinity>               2210          1          -    Covered              
+    Cross cross_negation_extremes                      50.00%        100          -    Uncovered            
+        covered/total bins:                                 2          4          -                      
+        missing/total bins:                                 2          4          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin negation_extreme                            0          1          -    ZERO                 
+            bin negation_normal                             0          1          -    ZERO                 
+            bin <non_negation,normal_range>              5391          1          -    Covered              
+            bin <non_negation,has_extremes>             34226          1          -    Covered              
+    Cross cross_size_hamming                           31.25%        100          -    Uncovered            
+        covered/total bins:                                 5         16          -                      
+        missing/total bins:                                11         16          -                      
+        % Hit:                                         31.25%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <both_large_b,med_high_weight>          10653          1          -    Covered              
+            bin <both_small_b,med_high_weight>           3239          1          -    Covered              
+            bin <both_large_b,med_low_weight>           12869          1          -    Covered              
+            bin <both_large_b,low_weight>                4191          1          -    Covered              
+            bin <both_small_b,low_weight>                8665          1          -    Covered              
+            bin <normal_b,*>                                0          1          4    ZERO                 
+            bin <mixed_b,*>                                 0          1          4    ZERO                 
+            bin <*,high_weight>                             0          1          4    ZERO                 
+            bin <both_small_b,med_low_weight>               0          1          1    ZERO                 
+ Covergroup instance \/ge_double_scalarmult_dpi_tb_new_sv_unit::coverage_collector::cg_ec_functional  
+                                                       73.12%        100          -    Uncovered            
+    covered/total bins:                                    24         42          -                      
+    missing/total bins:                                    18         42          -                      
+    % Hit:                                             57.14%        100          -                      
+    Coverpoint cp_scalar_doubling                     100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin doubling                                     5222          1          -    Covered              
+        bin non_doubling                                34395          1          -    Covered              
+    Coverpoint cp_scalar_negation                      50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin negation                                        0          1          -    ZERO                 
+        bin non_negation                                39617          1          -    Covered              
+    Coverpoint cp_scalar_overflow                     100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin overflow                                     4191          1          -    Covered              
+        bin no_overflow                                 35426          1          -    Covered              
+    Coverpoint cp_scalar_size                          50.00%        100          -    Uncovered            
+        covered/total bins:                                 2          4          -                      
+        missing/total bins:                                 2          4          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin both_small_b                                11904          1          -    Covered              
+        bin both_large_b                                27713          1          -    Covered              
+        bin mixed_b                                         0          1          -    ZERO                 
+        bin normal_b                                        0          1          -    ZERO                 
+    Coverpoint cp_point_infinity                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin at_infinity                                  2210          1          -    Covered              
+        bin finite_point                                37407          1          -    Covered              
+    Coverpoint cp_coordinate_extremes                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin has_extremes                                34226          1          -    Covered              
+        bin normal_range                                 5391          1          -    Covered              
+    Coverpoint cp_hamming_weight                       75.00%        100          -    Uncovered            
+        covered/total bins:                                 3          4          -                      
+        missing/total bins:                                 1          4          -                      
+        % Hit:                                         75.00%        100          -                      
+        bin low_weight                                  12856          1          -    Covered              
+        bin med_low_weight                              12869          1          -    Covered              
+        bin med_high_weight                             13892          1          -    Covered              
+        bin high_weight                                     0          1          -    ZERO                 
+    Cross cross_doubling_point                         75.00%        100          -    Uncovered            
+        covered/total bins:                                 3          4          -                      
+        missing/total bins:                                 1          4          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin doubling_finite                          5222          1          -    Covered              
+            bin doubling_infinity                           0          1          -    ZERO                 
+            bin <non_doubling,finite_point>             32185          1          -    Covered              
+            bin <non_doubling,at_infinity>               2210          1          -    Covered              
+    Cross cross_negation_extremes                      50.00%        100          -    Uncovered            
+        covered/total bins:                                 2          4          -                      
+        missing/total bins:                                 2          4          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin negation_extreme                            0          1          -    ZERO                 
+            bin negation_normal                             0          1          -    ZERO                 
+            bin <non_negation,normal_range>              5391          1          -    Covered              
+            bin <non_negation,has_extremes>             34226          1          -    Covered              
+    Cross cross_size_hamming                           31.25%        100          -    Uncovered            
+        covered/total bins:                                 5         16          -                      
+        missing/total bins:                                11         16          -                      
+        % Hit:                                         31.25%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <both_large_b,med_high_weight>          10653          1          -    Covered              
+            bin <both_small_b,med_high_weight>           3239          1          -    Covered              
+            bin <both_large_b,med_low_weight>           12869          1          -    Covered              
+            bin <both_large_b,low_weight>                4191          1          -    Covered              
+            bin <both_small_b,low_weight>                8665          1          -    Covered              
+            bin <normal_b,*>                                0          1          4    ZERO                 
+            bin <mixed_b,*>                                 0          1          4    ZERO                 
+            bin <*,high_weight>                             0          1          4    ZERO                 
+            bin <both_small_b,med_low_weight>               0          1          1    ZERO                 
+ TYPE /ge_double_scalarmult_dpi_tb_new_sv_unit/coverage_collector/cg_results 
+                                                       77.77%        100          -    Uncovered            
+    covered/total bins:                                    13         20          -                      
+    missing/total bins:                                     7         20          -                      
+    % Hit:                                             65.00%        100          -                      
+    Coverpoint cp_match                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin match                                       16149          1          -    Covered              
+        bin mismatch                                    23468          1          -    Covered              
+    Coverpoint cp_test_type                            83.33%        100          -    Uncovered            
+        covered/total bins:                                 5          6          -                      
+        missing/total bins:                                 1          6          -                      
+        % Hit:                                         83.33%        100          -                      
+        bin auto[DIRECTED_ZERO_BOTH]                     7634          1          -    Covered              
+        bin auto[DIRECTED_ZERO_A]                           0          1          -    ZERO                 
+        bin auto[DIRECTED_ZERO_B]                        3239          1          -    Covered              
+        bin auto[DIRECTED_ONE]                           1031          1          -    Covered              
+        bin auto[DIRECTED_MAX]                           4191          1          -    Covered              
+        bin auto[RANDOM_VALID]                          23522          1          -    Covered              
+    Cross cross_type_result                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 6         12          -                      
+        missing/total bins:                                 6         12          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[RANDOM_VALID],mismatch>           19277          1          -    Covered              
+            bin <auto[DIRECTED_MAX],mismatch>            4191          1          -    Covered              
+            bin <auto[RANDOM_VALID],match>               4245          1          -    Covered              
+            bin <auto[DIRECTED_ONE],match>               1031          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_B],match>            3239          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_BOTH],match>         7634          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_A],*>                   0          1          2    ZERO                 
+            bin <auto[DIRECTED_ONE],mismatch>               0          1          1    ZERO                 
+            bin <auto[DIRECTED_ZERO_B],mismatch>            0          1          1    ZERO                 
+            bin <auto[DIRECTED_ZERO_BOTH],mismatch> 
+                                                            0          1          1    ZERO                 
+            bin <auto[DIRECTED_MAX],match>                  0          1          1    ZERO                 
+ Covergroup instance \/ge_double_scalarmult_dpi_tb_new_sv_unit::coverage_collector::cg_results  
+                                                       77.77%        100          -    Uncovered            
+    covered/total bins:                                    13         20          -                      
+    missing/total bins:                                     7         20          -                      
+    % Hit:                                             65.00%        100          -                      
+    Coverpoint cp_match                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin match                                       16149          1          -    Covered              
+        bin mismatch                                    23468          1          -    Covered              
+    Coverpoint cp_test_type                            83.33%        100          -    Uncovered            
+        covered/total bins:                                 5          6          -                      
+        missing/total bins:                                 1          6          -                      
+        % Hit:                                         83.33%        100          -                      
+        bin auto[DIRECTED_ZERO_BOTH]                     7634          1          -    Covered              
+        bin auto[DIRECTED_ZERO_A]                           0          1          -    ZERO                 
+        bin auto[DIRECTED_ZERO_B]                        3239          1          -    Covered              
+        bin auto[DIRECTED_ONE]                           1031          1          -    Covered              
+        bin auto[DIRECTED_MAX]                           4191          1          -    Covered              
+        bin auto[RANDOM_VALID]                          23522          1          -    Covered              
+    Cross cross_type_result                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 6         12          -                      
+        missing/total bins:                                 6         12          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[RANDOM_VALID],mismatch>           19277          1          -    Covered              
+            bin <auto[DIRECTED_MAX],mismatch>            4191          1          -    Covered              
+            bin <auto[RANDOM_VALID],match>               4245          1          -    Covered              
+            bin <auto[DIRECTED_ONE],match>               1031          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_B],match>            3239          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_BOTH],match>         7634          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_A],*>                   0          1          2    ZERO                 
+            bin <auto[DIRECTED_ONE],mismatch>               0          1          1    ZERO                 
+            bin <auto[DIRECTED_ZERO_B],mismatch>            0          1          1    ZERO                 
+            bin <auto[DIRECTED_ZERO_BOTH],mismatch> 
+                                                            0          1          1    ZERO                 
+            bin <auto[DIRECTED_MAX],match>                  0          1          1    ZERO                 
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /ge_double_scalarmult_dpi_tb_new_sv_unit/coverage_collector/cg_scalars 
+                                                       45.33%        100          -    Uncovered            
+    covered/total bins:                                    10         35          -                      
+    missing/total bins:                                    25         35          -                      
+    % Hit:                                             28.57%        100          -                      
+    Coverpoint cp_a                                    60.00%        100          -    Uncovered            
+        covered/total bins:                                 3          5          -                      
+        missing/total bins:                                 2          5          -                      
+        % Hit:                                         60.00%        100          -                      
+    Coverpoint cp_b                                    60.00%        100          -    Uncovered            
+        covered/total bins:                                 3          5          -                      
+        missing/total bins:                                 2          5          -                      
+        % Hit:                                         60.00%        100          -                      
+    Cross cross_ab                                     16.00%        100          -    Uncovered            
+        covered/total bins:                                 4         25          -                      
+        missing/total bins:                                21         25          -                      
+        % Hit:                                         16.00%        100          -                      
+ Covergroup instance \/ge_double_scalarmult_dpi_tb_new_sv_unit::coverage_collector::cg_scalars  
+                                                       45.33%        100          -    Uncovered            
+    covered/total bins:                                    10         35          -                      
+    missing/total bins:                                    25         35          -                      
+    % Hit:                                             28.57%        100          -                      
+    Coverpoint cp_a                                    60.00%        100          -    Uncovered            
+        covered/total bins:                                 3          5          -                      
+        missing/total bins:                                 2          5          -                      
+        % Hit:                                         60.00%        100          -                      
+        bin zero                                         7634          1          -    Covered              
+        bin small_vals                                   1031          1          -    Covered              
+        bin medium_vals                                     0          1          -    ZERO                 
+        bin large_vals                                  26761          1          -    Covered              
+        bin max                                             0          1          -    ZERO                 
+    Coverpoint cp_b                                    60.00%        100          -    Uncovered            
+        covered/total bins:                                 3          5          -                      
+        missing/total bins:                                 2          5          -                      
+        % Hit:                                         60.00%        100          -                      
+        bin zero                                        10873          1          -    Covered              
+        bin small_vals                                   1031          1          -    Covered              
+        bin medium_vals                                     0          1          -    ZERO                 
+        bin large_vals                                  23522          1          -    Covered              
+        bin max                                             0          1          -    ZERO                 
+    Cross cross_ab                                     16.00%        100          -    Uncovered            
+        covered/total bins:                                 4         25          -                      
+        missing/total bins:                                21         25          -                      
+        % Hit:                                         16.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <large_vals,large_vals>                 23522          1          -    Covered              
+            bin <small_vals,small_vals>                  1031          1          -    Covered              
+            bin <large_vals,zero>                        3239          1          -    Covered              
+            bin <zero,zero>                              7634          1          -    Covered              
+            bin <max,*>                                     0          1          5    ZERO                 
+            bin <medium_vals,*>                             0          1          5    ZERO                 
+            bin <*,max>                                     0          1          5    ZERO                 
+            bin <*,medium_vals>                             0          1          5    ZERO                 
+            bin <small_vals,large_vals>                     0          1          1    ZERO                 
+            bin <zero,large_vals>                           0          1          1    ZERO                 
+            bin <large_vals,small_vals>                     0          1          1    ZERO                 
+            bin <zero,small_vals>                           0          1          1    ZERO                 
+            bin <small_vals,zero>                           0          1          1    ZERO                 
+ TYPE /ge_double_scalarmult_dpi_tb_new_sv_unit/coverage_collector/cg_ec_functional 
+                                                       73.12%        100          -    Uncovered            
+    covered/total bins:                                    24         42          -                      
+    missing/total bins:                                    18         42          -                      
+    % Hit:                                             57.14%        100          -                      
+    Coverpoint cp_scalar_doubling                     100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin doubling                                     5222          1          -    Covered              
+        bin non_doubling                                34395          1          -    Covered              
+    Coverpoint cp_scalar_negation                      50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin negation                                        0          1          -    ZERO                 
+        bin non_negation                                39617          1          -    Covered              
+    Coverpoint cp_scalar_overflow                     100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin overflow                                     4191          1          -    Covered              
+        bin no_overflow                                 35426          1          -    Covered              
+    Coverpoint cp_scalar_size                          50.00%        100          -    Uncovered            
+        covered/total bins:                                 2          4          -                      
+        missing/total bins:                                 2          4          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin both_small_b                                11904          1          -    Covered              
+        bin both_large_b                                27713          1          -    Covered              
+        bin mixed_b                                         0          1          -    ZERO                 
+        bin normal_b                                        0          1          -    ZERO                 
+    Coverpoint cp_point_infinity                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin at_infinity                                  2210          1          -    Covered              
+        bin finite_point                                37407          1          -    Covered              
+    Coverpoint cp_coordinate_extremes                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin has_extremes                                34226          1          -    Covered              
+        bin normal_range                                 5391          1          -    Covered              
+    Coverpoint cp_hamming_weight                       75.00%        100          -    Uncovered            
+        covered/total bins:                                 3          4          -                      
+        missing/total bins:                                 1          4          -                      
+        % Hit:                                         75.00%        100          -                      
+        bin low_weight                                  12856          1          -    Covered              
+        bin med_low_weight                              12869          1          -    Covered              
+        bin med_high_weight                             13892          1          -    Covered              
+        bin high_weight                                     0          1          -    ZERO                 
+    Cross cross_doubling_point                         75.00%        100          -    Uncovered            
+        covered/total bins:                                 3          4          -                      
+        missing/total bins:                                 1          4          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin doubling_finite                          5222          1          -    Covered              
+            bin doubling_infinity                           0          1          -    ZERO                 
+            bin <non_doubling,finite_point>             32185          1          -    Covered              
+            bin <non_doubling,at_infinity>               2210          1          -    Covered              
+    Cross cross_negation_extremes                      50.00%        100          -    Uncovered            
+        covered/total bins:                                 2          4          -                      
+        missing/total bins:                                 2          4          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin negation_extreme                            0          1          -    ZERO                 
+            bin negation_normal                             0          1          -    ZERO                 
+            bin <non_negation,normal_range>              5391          1          -    Covered              
+            bin <non_negation,has_extremes>             34226          1          -    Covered              
+    Cross cross_size_hamming                           31.25%        100          -    Uncovered            
+        covered/total bins:                                 5         16          -                      
+        missing/total bins:                                11         16          -                      
+        % Hit:                                         31.25%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <both_large_b,med_high_weight>          10653          1          -    Covered              
+            bin <both_small_b,med_high_weight>           3239          1          -    Covered              
+            bin <both_large_b,med_low_weight>           12869          1          -    Covered              
+            bin <both_large_b,low_weight>                4191          1          -    Covered              
+            bin <both_small_b,low_weight>                8665          1          -    Covered              
+            bin <normal_b,*>                                0          1          4    ZERO                 
+            bin <mixed_b,*>                                 0          1          4    ZERO                 
+            bin <*,high_weight>                             0          1          4    ZERO                 
+            bin <both_small_b,med_low_weight>               0          1          1    ZERO                 
+ Covergroup instance \/ge_double_scalarmult_dpi_tb_new_sv_unit::coverage_collector::cg_ec_functional  
+                                                       73.12%        100          -    Uncovered            
+    covered/total bins:                                    24         42          -                      
+    missing/total bins:                                    18         42          -                      
+    % Hit:                                             57.14%        100          -                      
+    Coverpoint cp_scalar_doubling                     100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin doubling                                     5222          1          -    Covered              
+        bin non_doubling                                34395          1          -    Covered              
+    Coverpoint cp_scalar_negation                      50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin negation                                        0          1          -    ZERO                 
+        bin non_negation                                39617          1          -    Covered              
+    Coverpoint cp_scalar_overflow                     100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin overflow                                     4191          1          -    Covered              
+        bin no_overflow                                 35426          1          -    Covered              
+    Coverpoint cp_scalar_size                          50.00%        100          -    Uncovered            
+        covered/total bins:                                 2          4          -                      
+        missing/total bins:                                 2          4          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin both_small_b                                11904          1          -    Covered              
+        bin both_large_b                                27713          1          -    Covered              
+        bin mixed_b                                         0          1          -    ZERO                 
+        bin normal_b                                        0          1          -    ZERO                 
+    Coverpoint cp_point_infinity                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin at_infinity                                  2210          1          -    Covered              
+        bin finite_point                                37407          1          -    Covered              
+    Coverpoint cp_coordinate_extremes                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin has_extremes                                34226          1          -    Covered              
+        bin normal_range                                 5391          1          -    Covered              
+    Coverpoint cp_hamming_weight                       75.00%        100          -    Uncovered            
+        covered/total bins:                                 3          4          -                      
+        missing/total bins:                                 1          4          -                      
+        % Hit:                                         75.00%        100          -                      
+        bin low_weight                                  12856          1          -    Covered              
+        bin med_low_weight                              12869          1          -    Covered              
+        bin med_high_weight                             13892          1          -    Covered              
+        bin high_weight                                     0          1          -    ZERO                 
+    Cross cross_doubling_point                         75.00%        100          -    Uncovered            
+        covered/total bins:                                 3          4          -                      
+        missing/total bins:                                 1          4          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin doubling_finite                          5222          1          -    Covered              
+            bin doubling_infinity                           0          1          -    ZERO                 
+            bin <non_doubling,finite_point>             32185          1          -    Covered              
+            bin <non_doubling,at_infinity>               2210          1          -    Covered              
+    Cross cross_negation_extremes                      50.00%        100          -    Uncovered            
+        covered/total bins:                                 2          4          -                      
+        missing/total bins:                                 2          4          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin negation_extreme                            0          1          -    ZERO                 
+            bin negation_normal                             0          1          -    ZERO                 
+            bin <non_negation,normal_range>              5391          1          -    Covered              
+            bin <non_negation,has_extremes>             34226          1          -    Covered              
+    Cross cross_size_hamming                           31.25%        100          -    Uncovered            
+        covered/total bins:                                 5         16          -                      
+        missing/total bins:                                11         16          -                      
+        % Hit:                                         31.25%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <both_large_b,med_high_weight>          10653          1          -    Covered              
+            bin <both_small_b,med_high_weight>           3239          1          -    Covered              
+            bin <both_large_b,med_low_weight>           12869          1          -    Covered              
+            bin <both_large_b,low_weight>                4191          1          -    Covered              
+            bin <both_small_b,low_weight>                8665          1          -    Covered              
+            bin <normal_b,*>                                0          1          4    ZERO                 
+            bin <mixed_b,*>                                 0          1          4    ZERO                 
+            bin <*,high_weight>                             0          1          4    ZERO                 
+            bin <both_small_b,med_low_weight>               0          1          1    ZERO                 
+ TYPE /ge_double_scalarmult_dpi_tb_new_sv_unit/coverage_collector/cg_results 
+                                                       77.77%        100          -    Uncovered            
+    covered/total bins:                                    13         20          -                      
+    missing/total bins:                                     7         20          -                      
+    % Hit:                                             65.00%        100          -                      
+    Coverpoint cp_match                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin match                                       16149          1          -    Covered              
+        bin mismatch                                    23468          1          -    Covered              
+    Coverpoint cp_test_type                            83.33%        100          -    Uncovered            
+        covered/total bins:                                 5          6          -                      
+        missing/total bins:                                 1          6          -                      
+        % Hit:                                         83.33%        100          -                      
+        bin auto[DIRECTED_ZERO_BOTH]                     7634          1          -    Covered              
+        bin auto[DIRECTED_ZERO_A]                           0          1          -    ZERO                 
+        bin auto[DIRECTED_ZERO_B]                        3239          1          -    Covered              
+        bin auto[DIRECTED_ONE]                           1031          1          -    Covered              
+        bin auto[DIRECTED_MAX]                           4191          1          -    Covered              
+        bin auto[RANDOM_VALID]                          23522          1          -    Covered              
+    Cross cross_type_result                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 6         12          -                      
+        missing/total bins:                                 6         12          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[RANDOM_VALID],mismatch>           19277          1          -    Covered              
+            bin <auto[DIRECTED_MAX],mismatch>            4191          1          -    Covered              
+            bin <auto[RANDOM_VALID],match>               4245          1          -    Covered              
+            bin <auto[DIRECTED_ONE],match>               1031          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_B],match>            3239          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_BOTH],match>         7634          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_A],*>                   0          1          2    ZERO                 
+            bin <auto[DIRECTED_ONE],mismatch>               0          1          1    ZERO                 
+            bin <auto[DIRECTED_ZERO_B],mismatch>            0          1          1    ZERO                 
+            bin <auto[DIRECTED_ZERO_BOTH],mismatch> 
+                                                            0          1          1    ZERO                 
+            bin <auto[DIRECTED_MAX],match>                  0          1          1    ZERO                 
+ Covergroup instance \/ge_double_scalarmult_dpi_tb_new_sv_unit::coverage_collector::cg_results  
+                                                       77.77%        100          -    Uncovered            
+    covered/total bins:                                    13         20          -                      
+    missing/total bins:                                     7         20          -                      
+    % Hit:                                             65.00%        100          -                      
+    Coverpoint cp_match                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin match                                       16149          1          -    Covered              
+        bin mismatch                                    23468          1          -    Covered              
+    Coverpoint cp_test_type                            83.33%        100          -    Uncovered            
+        covered/total bins:                                 5          6          -                      
+        missing/total bins:                                 1          6          -                      
+        % Hit:                                         83.33%        100          -                      
+        bin auto[DIRECTED_ZERO_BOTH]                     7634          1          -    Covered              
+        bin auto[DIRECTED_ZERO_A]                           0          1          -    ZERO                 
+        bin auto[DIRECTED_ZERO_B]                        3239          1          -    Covered              
+        bin auto[DIRECTED_ONE]                           1031          1          -    Covered              
+        bin auto[DIRECTED_MAX]                           4191          1          -    Covered              
+        bin auto[RANDOM_VALID]                          23522          1          -    Covered              
+    Cross cross_type_result                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 6         12          -                      
+        missing/total bins:                                 6         12          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[RANDOM_VALID],mismatch>           19277          1          -    Covered              
+            bin <auto[DIRECTED_MAX],mismatch>            4191          1          -    Covered              
+            bin <auto[RANDOM_VALID],match>               4245          1          -    Covered              
+            bin <auto[DIRECTED_ONE],match>               1031          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_B],match>            3239          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_BOTH],match>         7634          1          -    Covered              
+            bin <auto[DIRECTED_ZERO_A],*>                   0          1          2    ZERO                 
+            bin <auto[DIRECTED_ONE],mismatch>               0          1          1    ZERO                 
+            bin <auto[DIRECTED_ZERO_B],mismatch>            0          1          1    ZERO                 
+            bin <auto[DIRECTED_ZERO_BOTH],mismatch> 
+                                                            0          1          1    ZERO                 
+            bin <auto[DIRECTED_MAX],match>                  0          1          1    ZERO                 
+
+TOTAL COVERGROUP COVERAGE: 65.41%  COVERGROUP TYPES: 3
+
+Total Coverage By Instance (filtered view): 65.41%
+

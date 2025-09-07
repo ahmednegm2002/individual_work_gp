@@ -1,0 +1,336 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /ge_double_scalarmult_dpi_tb_new
+=== Design Unit: work.ge_double_scalarmult_dpi_tb_new
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses         12        na        na        na
+            Covergroup Bins         49        49         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /ge_double_scalarmult_dpi_tb_new/ge_double_scalarmult_cg 
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    49         49          -                      
+    missing/total bins:                                     0         49          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_scalar_a                            100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_scalar_b                            100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_point_x                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_point_y                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_point_z                             100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_test_type                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_zero_zero                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_zero_max                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_max_zero                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_small_small                         100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_scalar_a_msb                        100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_scalar_b_msb                        100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/ge_double_scalarmult_dpi_tb_new/cov_group  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    49         49          -                      
+    missing/total bins:                                     0         49          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_scalar_a                            100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           50          1          -    Covered              
+        bin one                                             4          1          -    Covered              
+        bin small_pos                                       6          1          -    Covered              
+        bin large_pos                                      84          1          -    Covered              
+        bin pattern_5555                                    2          1          -    Covered              
+        bin pattern_AAAA                                    1          1          -    Covered              
+        bin max_value                                       6          1          -    Covered              
+        bin msb_set                                        45          1          -    Covered              
+    Coverpoint cp_scalar_b                            100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           71          1          -    Covered              
+        bin one                                             4          1          -    Covered              
+        bin small_pos                                       6          1          -    Covered              
+        bin large_pos                                      63          1          -    Covered              
+        bin pattern_5555                                    1          1          -    Covered              
+        bin pattern_AAAA                                    2          1          -    Covered              
+        bin max_value                                       5          1          -    Covered              
+        bin msb_set                                        31          1          -    Covered              
+    Coverpoint cp_point_x                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            3          1          -    Covered              
+        bin one                                             3          1          -    Covered              
+        bin small_vals                                      1          1          -    Covered              
+        bin large_vals                                      1          1          -    Covered              
+        bin very_large                                    136          1          -    Covered              
+        bin base_point_x                                   24          1          -    Covered              
+    Coverpoint cp_point_y                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            1          1          -    Covered              
+        bin one                                             5          1          -    Covered              
+        bin small_vals                                      1          1          -    Covered              
+        bin large_vals                                      1          1          -    Covered              
+        bin very_large                                    136          1          -    Covered              
+        bin base_point_y                                   24          1          -    Covered              
+    Coverpoint cp_point_z                             100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            1          1          -    Covered              
+        bin one                                            29          1          -    Covered              
+        bin small_vals                                      1          1          -    Covered              
+        bin large_vals                                      1          1          -    Covered              
+        bin very_large                                    112          1          -    Covered              
+    Coverpoint cp_test_type                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin directed                                       30          1          -    Covered              
+        bin random                                        114          1          -    Covered              
+    Coverpoint cp_zero_zero                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       139          1          -    Covered              
+        bin auto[1]                                         5          1          -    Covered              
+    Coverpoint cp_zero_max                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       143          1          -    Covered              
+        bin auto[1]                                         1          1          -    Covered              
+    Coverpoint cp_max_zero                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       143          1          -    Covered              
+        bin auto[1]                                         1          1          -    Covered              
+    Coverpoint cp_small_small                         100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       139          1          -    Covered              
+        bin auto[1]                                         5          1          -    Covered              
+    Coverpoint cp_scalar_a_msb                        100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero_msb                                       62          1          -    Covered              
+        bin low_msb                                        37          1          -    Covered              
+        bin max_msb                                        10          1          -    Covered              
+    Coverpoint cp_scalar_b_msb                        100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero_msb                                       84          1          -    Covered              
+        bin low_msb                                        29          1          -    Covered              
+        bin max_msb                                         8          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /ge_double_scalarmult_dpi_tb_new/ge_double_scalarmult_cg 
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    49         49          -                      
+    missing/total bins:                                     0         49          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_scalar_a                            100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_scalar_b                            100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_point_x                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_point_y                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_point_z                             100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_test_type                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_zero_zero                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_zero_max                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_max_zero                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_small_small                         100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_scalar_a_msb                        100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_scalar_b_msb                        100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/ge_double_scalarmult_dpi_tb_new/cov_group  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    49         49          -                      
+    missing/total bins:                                     0         49          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_scalar_a                            100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           50          1          -    Covered              
+        bin one                                             4          1          -    Covered              
+        bin small_pos                                       6          1          -    Covered              
+        bin large_pos                                      84          1          -    Covered              
+        bin pattern_5555                                    2          1          -    Covered              
+        bin pattern_AAAA                                    1          1          -    Covered              
+        bin max_value                                       6          1          -    Covered              
+        bin msb_set                                        45          1          -    Covered              
+    Coverpoint cp_scalar_b                            100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           71          1          -    Covered              
+        bin one                                             4          1          -    Covered              
+        bin small_pos                                       6          1          -    Covered              
+        bin large_pos                                      63          1          -    Covered              
+        bin pattern_5555                                    1          1          -    Covered              
+        bin pattern_AAAA                                    2          1          -    Covered              
+        bin max_value                                       5          1          -    Covered              
+        bin msb_set                                        31          1          -    Covered              
+    Coverpoint cp_point_x                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            3          1          -    Covered              
+        bin one                                             3          1          -    Covered              
+        bin small_vals                                      1          1          -    Covered              
+        bin large_vals                                      1          1          -    Covered              
+        bin very_large                                    136          1          -    Covered              
+        bin base_point_x                                   24          1          -    Covered              
+    Coverpoint cp_point_y                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            1          1          -    Covered              
+        bin one                                             5          1          -    Covered              
+        bin small_vals                                      1          1          -    Covered              
+        bin large_vals                                      1          1          -    Covered              
+        bin very_large                                    136          1          -    Covered              
+        bin base_point_y                                   24          1          -    Covered              
+    Coverpoint cp_point_z                             100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            1          1          -    Covered              
+        bin one                                            29          1          -    Covered              
+        bin small_vals                                      1          1          -    Covered              
+        bin large_vals                                      1          1          -    Covered              
+        bin very_large                                    112          1          -    Covered              
+    Coverpoint cp_test_type                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin directed                                       30          1          -    Covered              
+        bin random                                        114          1          -    Covered              
+    Coverpoint cp_zero_zero                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       139          1          -    Covered              
+        bin auto[1]                                         5          1          -    Covered              
+    Coverpoint cp_zero_max                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       143          1          -    Covered              
+        bin auto[1]                                         1          1          -    Covered              
+    Coverpoint cp_max_zero                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       143          1          -    Covered              
+        bin auto[1]                                         1          1          -    Covered              
+    Coverpoint cp_small_small                         100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       139          1          -    Covered              
+        bin auto[1]                                         5          1          -    Covered              
+    Coverpoint cp_scalar_a_msb                        100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero_msb                                       62          1          -    Covered              
+        bin low_msb                                        37          1          -    Covered              
+        bin max_msb                                        10          1          -    Covered              
+    Coverpoint cp_scalar_b_msb                        100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero_msb                                       84          1          -    Covered              
+        bin low_msb                                        29          1          -    Covered              
+        bin max_msb                                         8          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+

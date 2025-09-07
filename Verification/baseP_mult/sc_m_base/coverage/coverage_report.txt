@@ -1,0 +1,9 @@
+QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+Start time: 04:17:10 on Jun 11,2025
+vcover report -html -htmldir coverage/html coverage/coverage.ucdb 
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+** Warning: (vcover-19053) Option '-htmldir' has been deprecated. Please use option '-output' instead.
+
+End time: 04:17:11 on Jun 11,2025, Elapsed time: 0:00:01
+Errors: 0, Warnings: 1

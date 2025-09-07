@@ -1,0 +1,87 @@
+Coverage Report Summary Data by file
+
+=================================================================================
+=== File: D:/EECE/fourth_year_garduation_year_2025/GP/final_RTL/RTL_FINAL_VERSION/ED25519/fe_modules/fe_add.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280       660       620    51.56%
+
+=================================================================================
+=== File: D:/EECE/fourth_year_garduation_year_2025/GP/final_RTL/RTL_FINAL_VERSION/ED25519/fe_modules/fe_mul_modified.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     184       184         0   100.00%
+    Toggles                      17536     17476        60    99.65%
+
+=================================================================================
+=== File: D:/EECE/fourth_year_garduation_year_2025/GP/final_RTL/RTL_FINAL_VERSION/ED25519/fe_modules/fe_sq.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     128       128         0   100.00%
+    Toggles                      11072     10878       194    98.24%
+
+=================================================================================
+=== File: D:/EECE/fourth_year_garduation_year_2025/GP/final_RTL/RTL_FINAL_VERSION/ED25519/fe_modules/fe_sq2.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     138       138         0   100.00%
+    Toggles                      11072     10870       202    98.17%
+
+=================================================================================
+=== File: D:/EECE/fourth_year_garduation_year_2025/GP/final_RTL/RTL_FINAL_VERSION/ED25519/fe_modules/fe_sub.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+    Toggles                       1280      1280         0   100.00%
+
+=================================================================================
+=== File: D:/EECE/fourth_year_garduation_year_2025/GP/final_RTL/RTL_FINAL_VERSION/ED25519/others/slide_rtl.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        63        59         4    93.65%
+    Conditions                      17        12         5    70.58%
+    FSM States                      16        15         1    93.75%
+    FSM Transitions                 40        22        18    55.00%
+    Statements                      68        64         4    94.11%
+    Toggles                        150       139        11    92.66%
+
+=================================================================================
+=== File: bi-constants-rom.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         9         8         1    88.88%
+    Statements                      28        25         3    89.28%
+
+=================================================================================
+=== File: ge_double_scalarmult_dpi_tb_new.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        36        25        11    69.44%
+    Conditions                      16         6        10    37.50%
+    Statements                     150       138        12    92.00%
+    Toggles                          2         2         0   100.00%
+
+=================================================================================
+=== File: ge_double_scalarmult_new.sv
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        59        57         2    96.61%
+    Conditions                      20        18         2    90.00%
+    Statements                      95        95         0   100.00%
+    Toggles                         54        50         4    92.59%
+
+
+TOTAL COVERGROUP COVERAGE: 65.41%  COVERGROUP TYPES: 3
+
+Total Coverage By File (code coverage only, filtered view): 83.49%
+

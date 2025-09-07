@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1749430622 source:c:\users\negma\downloads\ge_double_scalarmult_vartime.c.c
+	<stdint.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

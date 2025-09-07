@@ -1,0 +1,2 @@
+var g_data = {"22":{"st":"inst","pa":0,"n":"/ge_double_scalarmult_dpi_tb_new","l":"Verilog","sn":1,"du":{"n":"work.ge_double_scalarmult_dpi_tb_new","s":2,"b":1},"bc":[{"n":"ge_double_scalarmult_dpi_tb_new","s":22,"z":1}],"loc":{"cp":100.00,"data":{"gb":[49,49],"cvpc":[12],"g":[1,100.00]}}},"2":{"st":"du","pa":0,"n":"work.ge_double_scalarmult_dpi_tb_new","l":"Verilog","sn":1,"one_inst":22,"loc":{"cp":100.00,"data":{"gb":[49,49],"cvpc":[12],"g":[1,100.00]}}}};
+processSummaryData(g_data);
